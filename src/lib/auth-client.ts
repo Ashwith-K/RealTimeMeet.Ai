@@ -1,11 +1,4 @@
+
 import { createAuthClient } from "better-auth/react";
 
-export const authClient = createAuthClient({
-    baseURL: process.env.NEXT_PUBLIC_API_URL || "http://localhost:3000",
-    endpoints: {
-        signIn: "/api/auth/login",
-        signUp: "/api/auth/register",
-        signOut: "/api/auth/logout",
-        session: "/api/auth/session"
-    }
-});
+export const authClient = createAuthClient({});
